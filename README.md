@@ -1,7 +1,7 @@
 ![banner](banner.svg)
 
 > [!NOTE]
-> 👋 Sou o Victor, arquiteto de software. Atuo de ponta a ponta — requisitos, análise, desenvolvimento, testes, pipelines e implantação — em todos os segmentos, encarando o desafio que aparecer.
+> 👋 Sou o Victor, atualmente atuo como arquiteto de software enquanto sigo me especializando em IA.
 >
 > No tempo livre, desenvolvo um workflow agêntico que cobre todo o processo de software: requisitos viram análise e specs, specs viram código testado e implantado — e o código implantado vira documentação. Sempre com evidência e validação humana no caminho. Um dos módulos, por exemplo, analisa a causa raiz de bugs reais e propõe as correções.
 >
