@@ -124,7 +124,7 @@ Aberto para networking, open-source e projetos — ou caso tenha interesse, expe
 
 <div align="center">
 
-[![Linkedin Badge](https://img.shields.io/badge/-Victor%20Souza-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/victor-souza-762291213/)
+[![LinkedIn — Victor Souza](https://img.shields.io/badge/LinkedIn-Victor%20Souza-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/victor-souza-762291213)
 [![Telegram](https://img.shields.io/badge/-Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/victortms)
 
 </div>
