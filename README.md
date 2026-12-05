@@ -1,4 +1,4 @@
-![header](https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0d1117,100:1F6FEB&section=header&text=Victor%20Souza&fontSize=42&fontColor=ffffff&animation=fadeIn)
+![banner](banner.svg)
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&lines=Arquiteto+de+Software;Criador+do+GOLMET;Ponta+a+ponta%3A+do+briefing+ao+deploy" alt="typing">
@@ -118,6 +118,19 @@ Distribuidora B2B de conteúdo digital (streaming e apps) para provedores de int
   <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/victor-souza-dev/victor-souza-dev/output/github-contribution-grid-snake.svg">
 </picture>
 
+## 📈 Atividade
+
+![graph](https://github-readme-activity-graph.vercel.app/graph?username=victor-souza-dev&bg_color=0d1117&color=9aa4b2&line=ffd400&point=ffffff&area=true&hide_border=true)
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-summary?username=victor-souza-dev&theme=github" alt="summary">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=victor-souza-dev&theme=github" alt="stats">
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=victor-souza-dev&theme=github" alt="repos por linguagem">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=victor-souza-dev&theme=github" alt="commits por linguagem">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=victor-souza-dev&theme=github" alt="horários produtivos">
+</p>
 ## 📫 Vamos conversar?
 
 Aberto para networking, open-source e projetos — ou caso tenha interesse, experimente o [GOLMET](https://github.com/Golmet/golmet-cli), meu foco atual e me conte o que achou.
