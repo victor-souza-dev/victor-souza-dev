@@ -1,28 +1,116 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="210" viewBox="0 0 880 210">
-<defs>
-<linearGradient id="g" x1="0" x2="0" y1="0" y2="1">
-<stop offset="0" stop-color="#14161c"/>
-<stop offset="1" stop-color="#0c0d10"/>
-</linearGradient>
-</defs>
-<rect width="880" height="210" fill="url(#g)"/>
-<g fill="#ffd400">
-<circle cx="110" cy="185" r="1.4" opacity="0.8"><animate attributeName="cy" values="185;15" dur="10s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0" dur="10s" repeatCount="indefinite"/><animate attributeName="cx" values="110;124" dur="10s" repeatCount="indefinite"/></circle>
-<circle cx="210" cy="195" r="1.1" opacity="0.6"><animate attributeName="cy" values="195;25" dur="13s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.6;0" dur="13s" repeatCount="indefinite"/><animate attributeName="cx" values="210;198" dur="13s" repeatCount="indefinite"/></circle>
-<circle cx="330" cy="188" r="1.8" opacity="0.7"><animate attributeName="cy" values="188;12" dur="8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.7;0" dur="8s" repeatCount="indefinite"/><animate attributeName="cx" values="330;342" dur="8s" repeatCount="indefinite"/></circle>
-<circle cx="455" cy="192" r="1.2" opacity="0.5"><animate attributeName="cy" values="192;20" dur="12s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.5;0" dur="12s" repeatCount="indefinite"/><animate attributeName="cx" values="455;448" dur="12s" repeatCount="indefinite"/></circle>
-<circle cx="580" cy="186" r="1.5" opacity="0.8"><animate attributeName="cy" values="186;18" dur="9s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0" dur="9s" repeatCount="indefinite"/><animate attributeName="cx" values="580;592" dur="9s" repeatCount="indefinite"/></circle>
-<circle cx="700" cy="194" r="1" opacity="0.6"><animate attributeName="cy" values="194;22" dur="14s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.6;0" dur="14s" repeatCount="indefinite"/><animate attributeName="cx" values="700;690" dur="14s" repeatCount="indefinite"/></circle>
-<circle cx="810" cy="190" r="1.6" opacity="0.7"><animate attributeName="cy" values="190;16" dur="11s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.7;0" dur="11s" repeatCount="indefinite"/><animate attributeName="cx" values="810;822" dur="11s" repeatCount="indefinite"/></circle>
-<circle cx="760" cy="200" r="0.9" opacity="0.5"><animate attributeName="cy" values="200;30" dur="16s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.5;0" dur="16s" repeatCount="indefinite"/><animate attributeName="cx" values="760;748" dur="16s" repeatCount="indefinite"/></circle>
-<circle cx="65" cy="200" r="1.3" opacity="0.5"><animate attributeName="cy" values="200;35" dur="15s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.5;0" dur="15s" repeatCount="indefinite"/><animate attributeName="cx" values="65;78" dur="15s" repeatCount="indefinite"/></circle>
-<circle cx="510" cy="198" r="0.8" opacity="0.6"><animate attributeName="cy" values="198;28" dur="17s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.6;0" dur="17s" repeatCount="indefinite"/><animate attributeName="cx" values="510;520" dur="17s" repeatCount="indefinite"/></circle>
-</g>
-<g fill="#58a6ff">
-<circle cx="380" cy="196" r="1" opacity="0.4"><animate attributeName="cy" values="196;30" dur="18s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.4;0" dur="18s" repeatCount="indefinite"/></circle>
-<circle cx="865" cy="185" r="1" opacity="0.4"><animate attributeName="cy" values="185;45" dur="19s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.4;0" dur="19s" repeatCount="indefinite"/></circle>
-</g>
-<text x="440" y="96" text-anchor="middle" font-family="'Segoe UI',system-ui,sans-serif" font-size="36" font-weight="700" fill="#ffffff" letter-spacing="3">VICTOR SOUZA</text>
-<text x="440" y="130" text-anchor="middle" font-family="'Segoe UI',system-ui,sans-serif" font-size="15" fill="#9aa4b2" letter-spacing="1">Arquiteto de Software · Criador do GOLMET</text>
-<rect x="340" y="148" width="200" height="2" fill="#ffd400" opacity="0.55"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="210" viewBox="0 0 880 210" preserveAspectRatio="xMidYMid slice" role="img" aria-labelledby="banner-title banner-desc" xmlns:c2pa="http://c2pa.org/manifest">
+  <title id="banner-title">Victor Souza — Arquiteto de Software</title>
+  <desc id="banner-desc">Banner escuro com o nome Victor Souza, o cargo Arquiteto de Software e Criador do GOLMET, com faíscas douradas brilhantes subindo ao fundo.</desc>
+
+  <defs>
+    <linearGradient id="banner-bg" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#171a22"/>
+      <stop offset="1" stop-color="#0a0b0e"/>
+    </linearGradient>
+    <radialGradient id="banner-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffd400" stop-opacity="0.10"/>
+      <stop offset="0.6" stop-color="#ffd400" stop-opacity="0.03"/>
+      <stop offset="1" stop-color="#ffd400" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="banner-floor" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#ff9d00" stop-opacity="0"/>
+      <stop offset="1" stop-color="#ff9d00" stop-opacity="0.16"/>
+    </linearGradient>
+    <radialGradient id="banner-vignette" cx="50%" cy="50%" r="75%">
+      <stop offset="0.55" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.45"/>
+    </radialGradient>
+    <!-- glow em duas camadas: halo largo + brilho curto + núcleo nítido -->
+    <filter id="banner-spark" filterUnits="userSpaceOnUse" x="0" y="0" width="880" height="210">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="4" result="halo"/>
+      <feGaussianBlur in="SourceGraphic" stdDeviation="1.6" result="soft"/>
+      <feMerge>
+        <feMergeNode in="halo"/>
+        <feMergeNode in="halo"/>
+        <feMergeNode in="soft"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="banner-bokeh" filterUnits="userSpaceOnUse" x="0" y="0" width="880" height="210">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+  </defs>
+
+  <style>
+    .p, .k {
+      fill: #ffd84a;
+      opacity: 0;
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: rise var(--d) linear var(--b) infinite;
+    }
+    .p.b { fill: #6cb6ff; }
+    .k { fill: #ffb800; }
+    @keyframes rise {
+      0%   { transform: translate(0, 0) scale(0.6); opacity: 0; }
+      12%  { opacity: var(--o); }
+      45%  { transform: translate(calc(var(--dx) * 0.4), -105px) scale(1); }
+      100% { transform: translate(var(--dx), -250px) scale(0.3); opacity: 0; }
+    }
+    .p { animation-name: rise, twinkle; animation-duration: var(--d), 1.6s; animation-timing-function: linear, ease-in-out; animation-iteration-count: infinite, infinite; animation-delay: var(--b), var(--b); }
+    @keyframes twinkle { 50% { fill: #fff6c2; } }
+    @media (prefers-reduced-motion: reduce) {
+      .p, .k { animation: none; opacity: 0.35; transform: translate(0, -90px); }
+    }
+    .name { font: 700 42px 'Segoe UI', -apple-system, 'Helvetica Neue', Helvetica, Arial, system-ui, sans-serif; letter-spacing: 3px; }
+    .role { font: 400 19px 'Segoe UI', -apple-system, 'Helvetica Neue', Helvetica, Arial, system-ui, sans-serif; letter-spacing: 1px; }
+  </style>
+
+  <rect width="880" height="210" fill="url(#banner-bg)"/>
+  <ellipse cx="440" cy="105" rx="330" ry="115" fill="url(#banner-glow)"/>
+  <rect y="120" width="880" height="90" fill="url(#banner-floor)"/>
+
+  <g filter="url(#banner-bokeh)">
+    <circle class="k" cx="90" cy="218" r="7" style="--d:22s;--b:-5s;--dx:20px;--o:0.22"/>
+    <circle class="k" cx="240" cy="227" r="5" style="--d:26s;--b:-14s;--dx:-18px;--o:0.22"/>
+    <circle class="k" cx="430" cy="221" r="6" style="--d:30s;--b:-20s;--dx:14px;--o:0.22"/>
+    <circle class="k" cx="620" cy="230" r="5" style="--d:24s;--b:-9s;--dx:-16px;--o:0.22"/>
+    <circle class="k" cx="760" cy="220" r="8" style="--d:28s;--b:-2s;--dx:18px;--o:0.22"/>
+    <circle class="k" cx="850" cy="228" r="5" style="--d:25s;--b:-17s;--dx:-12px;--o:0.22"/>
+  </g>
+
+  <g filter="url(#banner-spark)">
+    <circle class="p" cx="20" cy="213" r="1.5" style="--d:13s;--b:-10s;--dx:-10px;--o:0.96"/>
+    <circle class="p" cx="50" cy="212" r="1.2" style="--d:15s;--b:-6s;--dx:-10px;--o:0.89"/>
+    <circle class="p" cx="75" cy="211" r="2.6" style="--d:13s;--b:0s;--dx:-15px;--o:0.93"/>
+    <circle class="p b" cx="113" cy="219" r="2.2" style="--d:7s;--b:-3s;--dx:-25px;--o:0.97"/>
+    <circle class="p" cx="137" cy="216" r="2.6" style="--d:8s;--b:-4s;--dx:-11px;--o:0.92"/>
+    <circle class="p" cx="165" cy="223" r="2.6" style="--d:8s;--b:0s;--dx:-23px;--o:0.94"/>
+    <circle class="p" cx="204" cy="215" r="2.2" style="--d:16s;--b:-14s;--dx:17px;--o:0.85"/>
+    <circle class="p" cx="231" cy="219" r="1.5" style="--d:8s;--b:-4s;--dx:18px;--o:0.95"/>
+    <circle class="p" cx="257" cy="214" r="1.2" style="--d:8s;--b:-8s;--dx:13px;--o:0.95"/>
+    <circle class="p" cx="295" cy="225" r="2.2" style="--d:7s;--b:-1s;--dx:18px;--o:0.49"/>
+    <circle class="p b" cx="313" cy="212" r="2.2" style="--d:8s;--b:-1s;--dx:23px;--o:0.49"/>
+    <circle class="p" cx="328" cy="221" r="3.0" style="--d:11s;--b:-10s;--dx:17px;--o:0.49"/>
+    <circle class="p" cx="355" cy="219" r="2.2" style="--d:12s;--b:-2s;--dx:-23px;--o:0.36"/>
+    <circle class="p" cx="387" cy="222" r="1.5" style="--d:13s;--b:-6s;--dx:10px;--o:0.38"/>
+    <circle class="p" cx="427" cy="222" r="1.5" style="--d:13s;--b:-13s;--dx:21px;--o:0.55"/>
+    <circle class="p" cx="467" cy="210" r="1.5" style="--d:8s;--b:-2s;--dx:-15px;--o:0.48"/>
+    <circle class="p" cx="483" cy="221" r="2.6" style="--d:9s;--b:-4s;--dx:8px;--o:0.38"/>
+    <circle class="p b" cx="515" cy="222" r="1.8" style="--d:9s;--b:-8s;--dx:-22px;--o:0.53"/>
+    <circle class="p" cx="537" cy="216" r="2.2" style="--d:8s;--b:-7s;--dx:9px;--o:0.39"/>
+    <circle class="p" cx="567" cy="214" r="1.2" style="--d:12s;--b:-9s;--dx:-11px;--o:0.35"/>
+    <circle class="p" cx="598" cy="214" r="1.8" style="--d:16s;--b:0s;--dx:-14px;--o:0.47"/>
+    <circle class="p" cx="630" cy="225" r="1.8" style="--d:16s;--b:-11s;--dx:11px;--o:0.82"/>
+    <circle class="p" cx="668" cy="220" r="2.2" style="--d:14s;--b:-7s;--dx:10px;--o:0.83"/>
+    <circle class="p" cx="690" cy="221" r="2.2" style="--d:9s;--b:-8s;--dx:-14px;--o:0.99"/>
+    <circle class="p b" cx="702" cy="215" r="2.6" style="--d:7s;--b:-4s;--dx:-16px;--o:0.9"/>
+    <circle class="p" cx="736" cy="216" r="1.5" style="--d:15s;--b:-10s;--dx:-27px;--o:0.96"/>
+    <circle class="p" cx="778" cy="210" r="2.2" style="--d:10s;--b:-3s;--dx:19px;--o:0.95"/>
+    <circle class="p" cx="806" cy="221" r="2.2" style="--d:11s;--b:-3s;--dx:22px;--o:0.96"/>
+    <circle class="p" cx="839" cy="220" r="1.8" style="--d:8s;--b:-3s;--dx:-15px;--o:0.89"/>
+    <circle class="p" cx="847" cy="212" r="2.6" style="--d:16s;--b:0s;--dx:28px;--o:0.87"/>
+  </g>
+
+  <rect width="880" height="210" fill="url(#banner-vignette)"/>
+
+  <!-- x deslocado +1.5 para compensar o letter-spacing final e centralizar de fato -->
+  <text class="name" x="441.5" y="92" text-anchor="middle" fill="#ffffff">VICTOR SOUZA</text>
+  <text class="role" x="440.5" y="130" text-anchor="middle" fill="#a6afbd">Arquiteto de Software · Criador do <tspan fill="#ffd400" font-weight="600">GOLMET</tspan></text>
+  <rect x="340" y="150" width="200" height="2" rx="1" fill="#ffd400" opacity="0.6"/>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTphMTFlOThhZC00YmQ1LTQxZDUtOGVmNC01MWMxYjNmNzg3ZWQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaO9l88C5wlIw0pbbt7jo5+0AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDozOTA5MjQ1OC1iOTk4LTQ4ZDAtYmMzOC02MGI3Mzg3YTlhYzVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNorWNFl4pEF7lUKuh3wPUO1gAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggoCOu6vFgVPuQ9/GWcghR5CR/OIV7HfVDaao1dXtg/F+kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaFm0pqkzguRGd9eQ38R6twIAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYILxHxO5uQZjnbDq8V9A8i13JBgNQmH+JK+kysJg6tEqEZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GRzyZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmExMWU5OGFkLTRiZDUtNDFkNS04ZWY0LTUxYzFiM2Y3ODdlZC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjMwYzdhMDViLTg4YjAtNDE1OC1hMDk1LTlhOGUyZTRkMjUzNXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCgI67q8WBU+5D38ZZyCFHkJH84hXsd9UNpqjV1e2D8X6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggmpIITHYjiAJ1C9t8b/ACl37F+JkQ2NEg8ZNq1usPFoSiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggah7569UfQt/Lhtdwhv6QHfffGdorcN7GDEZDahshjZ90Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQItA231Fsd9mxRjJwUuXZGaNDG8qr/LP5GNuWWnh58A327DSm5ZkEhFjgHLtWJ5yDy/H9ZK4PzI6FxET6SP9wSM=</c2pa:manifest></metadata></svg>
