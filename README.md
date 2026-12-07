@@ -3,7 +3,7 @@
 > [!NOTE]
 > 👋 Sou o Victor, atualmente arquiteto de software e entusiasta de IA no tempo livre.
 >
-> No tempo livre, desenvolvo um workflow agêntico que cobre todo o processo de software: requisitos viram análise e specs, specs viram código testado e implantado — e o código implantado vira documentação. Sempre com evidência e validação humana no caminho. Um dos módulos, por exemplo, analisa a causa raiz de bugs reais e propõe as correções.
+> No tempo livre, desenvolvo um workflow agêntico que cobre todo o processo de software: requisitos viram análise e specs, specs viram código testado e implantado, e o código implantado vira documentação. Sempre com evidência e validação humana no caminho. Um dos módulos, por exemplo, analisa a causa raiz de bugs reais e propõe as correções.
 >
 > O resto está nos grupos colapsáveis abaixo.
 
@@ -83,19 +83,9 @@ OpenCode · Claude Code · Cursor · Codex · Gemini CLI · Copilot · Antigravi
 
 </details>
 
-## 💼 Experiências
-
-### **Desenvolvedor Full-stack · PROCERGS** — ago/2024–hoje
-
-Modernização de uma frota de sistemas públicos (gestão agropecuária e defesa sanitária, fiscalização de campo, transparência e atendimento ao cidadão) para ~20 microsserviços Quarkus e ~26 micro-frontends Angular com Module Federation, com esteira Azure Pipelines sobre template corporativo versionado, deploy Helm em Kubernetes/OpenShift e SSO OAuth2/OIDC + JWT.
-
-### **Desenvolvedor Full-stack · Playhub** — jan–ago/2024
-
-Distribuidora B2B de conteúdo digital (streaming e apps) para provedores de internet.
-
 ## 🎓 Formação
 
-- 🎓 **Pós-graduação em Software Architecture** — [FIAP](https://postech.fiap.com.br/curso/software-architecture) (em andamento, 360h/10 meses) — DDD & Event Storming · Clean/Hexagonal · microsserviços & EDA (Saga, CQRS) · Kubernetes & Helm · IaC & GitOps · serverless · observabilidade · segurança (OWASP/STRIDE)
+- 🎓 **Pós-graduação em Software Architecture** — [FIAP](https://postech.fiap.com.br/curso/software-architecture) (em andamento, 360h/10 meses)
 - 🎓 **Análise e Desenvolvimento de Sistemas** — Uniasselvi
 - 🎓 **Técnico em Informática para Internet** — QI Faculdade e Escola Técnica
 
