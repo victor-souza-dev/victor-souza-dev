@@ -1,9 +1,9 @@
 ![banner](banner.svg)
 
 > [!NOTE]
-> 👋 Sou o Victor, atualmente arquiteto de software e entusiasta de IA no tempo livre.
+> 👋 Sou o Victor, atualmente arquiteto de software e entusiasta de IA nas horas vagas.
 >
-> No tempo livre, desenvolvo um workflow agêntico que cobre todo o processo de software: requisitos viram análise e specs, specs viram código testado e implantado, e o código implantado vira documentação. Sempre com evidência e validação humana no caminho. Um dos módulos, por exemplo, analisa a causa raiz de bugs reais e propõe as correções.
+> No tempo livre, me dedico a estudar IA enquanto sigo desenvolvendo e aprimorando um workflow agêntico chamado Golmet que cobre todo o processo de software: requisitos viram análise e specs, specs viram código testado e implantado, e o código implantado vira documentação. Sempre com evidência e validação humana no caminho. Curiosamente esse meu passatempo tem me levado a estudar várias coisas diferentes, tal como: neurolinguística, investigação forense, ontologia, arqueologia de software, entre outros. 
 >
 > O resto está nos grupos colapsáveis abaixo.
 
